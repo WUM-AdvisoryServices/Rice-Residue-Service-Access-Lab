@@ -1,0 +1,2 @@
+booking_id,grower_code,plot_code,service_type,requested_hectares,latest_workable_date,confirmed_date,completion_date,completed_hectares,total_charge_pkr,booking_status,barrier_code
+RR-01,G01,P01,baling,1.2,2027-11-04,2027-11-01,2027-11-02,1.0,4500,partial,access_constraint
